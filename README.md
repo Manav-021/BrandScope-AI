@@ -1,5 +1,10 @@
 # BrandScope AI — CatBoost CTR v5 integration
 
+LINK:www.brandscopeai.co.in
+
+
+
+
 This project preserves the existing Next.js UI, Express authentication/API,
 MongoDB data/history, brand consistency analyzer, insights, and PDF features.
 Only the CTR execution path was replaced.
@@ -95,4 +100,4 @@ Docker Compose YAML was validated, but containers were not built because Docker 
 unavailable in the test environment. Full browser/database testing remains pending.
 
 
-LINK:www.brandscopeai.co.in
+
