@@ -93,3 +93,6 @@ integration, secret scan, and preservation checks passed. See `TEST_RESULTS.md`.
 
 Docker Compose YAML was validated, but containers were not built because Docker was
 unavailable in the test environment. Full browser/database testing remains pending.
+
+
+LINK:www.brandscopeai.co.in
